@@ -3,6 +3,9 @@
 ### 1. Clone the Repository
 
 Start by cloning this repository to your local machine:
+```bash
+https://github.com/Ishant-Modi/Artemis.git
+```
 
 
 
